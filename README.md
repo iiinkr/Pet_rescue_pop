@@ -82,5 +82,5 @@ Users are advised to review this page periodically for any changes.
 
 If you have any questions or suggestions about our Privacy Policy, please contact us at:
 
-[Your Email Address]
+info@hnaulartschool.com
 
